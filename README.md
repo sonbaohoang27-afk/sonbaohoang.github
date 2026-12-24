@@ -1,2 +1,3 @@
 # sonbaohoang.github
-my personal wedsite
+Learning GitHub is fun.
+
